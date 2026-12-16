@@ -13,7 +13,7 @@
     "@nanostores/vue": "^0.10.0",
     "@nuxt/types": "^2.17.4",
     "@nuxtjs/google-fonts": "^3.2.0",
-    "@nuxtjs/i18n": "^8.3.1",
+    "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/robots": "^3.0.0",
     "@nuxtjs/sitemap": "^6.0.0-beta.4",
     "@nuxtjs/svg-sprite": "^1.0.2",
